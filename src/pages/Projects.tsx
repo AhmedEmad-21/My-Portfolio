@@ -79,7 +79,7 @@ const Projects = memo(() => {
               {project.src ? (
                 <div className="relative w-full h-80 md:h-96 rounded-lg overflow-hidden shadow-sm mx-auto cursor-pointer hover:shadow-md transition">
                   <a
-                    href={project.live || project.linkedin}
+                    href={project.live || project.linkedin || undefined}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block w-full h-full"

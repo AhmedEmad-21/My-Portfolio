@@ -156,42 +156,39 @@ export const contactItems = [
 
 export const projectData = [
   {
-    name: "Clinic Management System",
-    description: "Full-featured Back-End Management System for a psychological clinic. Features include client booking without registration, secure doctor dashboard, automatic appointment scheduling (online/offline), and complete CRUD operations for managing branches, client files, and session status.",
-    tech: ["Node.js", "Express.js", "Layered Architecture", "MongoDB Atlas", "Mongoose", "JWT", "Helmet", "Multer", "AJV"],
-    live: "https://clinic-system-hazel.vercel.app",
-    src: "/assets/Clinic-System-API.png",
-  },
-  {
     name: "Fatafeet - Kids Clothing Store (Full Stack)",
-    description: "Full-stack e-commerce store for a kids' clothing brand, in Arabic RTL. Storefront: age and gender browsing, products with per-variant size/color stock, product comparison, wishlist, cart, cash-on-delivery checkout, order tracking, returns and after-sales requests, bundles, coupons and size guides. Admin dashboard with roles and permissions: orders and shipments, inventory movements, suppliers and purchase orders, carriers and shipping rates, coupons and promos, abandoned carts, stock alerts, reviews and Q&A, content pages, reports and an audit log. Backend: Next.js API routes with Zod validation, idempotency keys and rate limiting, over a 37-model PostgreSQL schema. Includes backup and restore scripts and automated tests (unit, RBAC, order-race and API fuzz).",
+    description: "Full-stack online store for a kids' clothing brand, in Arabic. Shoppers browse by age and gender, pick size and color, and pay on delivery. An admin dashboard handles orders, stock, coupons and reports, on a Next.js API over PostgreSQL.",
     tech: ["Next.js 15", "React 19", "TypeScript", "Prisma", "PostgreSQL (Neon)", "Zod", "Vitest", "Cloudinary", "Vercel"],
     live: "https://fatafeet.vercel.app",
     src: "/assets/fatafeet.jpg",
     links: [
       { label: "Store", href: "https://fatafeet.vercel.app" },
-      { label: "Admin Dashboard", href: "https://fatafeet.vercel.app/admin" },
     ],
   },
   {
     name: "ASMA Kitchens (Full Stack)",
-    description: "Full-stack system for a kitchen showroom, in Arabic RTL, made of three separate apps. Public site: services, projects, materials, offers and FAQ, cost estimate, inspection booking with saved customer details, customer accounts with email password reset, and an interactive 3D kitchen designer (Three.js) with movable appliances, custom room shapes, measurements and PDF export. Management dashboard: jobs and visits, workshop, inventory, materials, finance, staff and accounts, reports and insights, notifications, a map of jobs and full control of the public site content. REST API: Express and Prisma on PostgreSQL with JWT auth, server-enforced roles, Zod validation, Helmet, rate limiting and email via nodemailer, with API, security and test reports.",
+    description: "Full-stack system for a kitchen showroom, in Arabic: a public site with cost estimates, inspection booking and an interactive 3D kitchen designer, a management dashboard, and a Node.js REST API over PostgreSQL.",
     tech: ["Next.js 15", "React 19", "TypeScript", "Three.js", "Node.js", "Express", "Prisma", "PostgreSQL (Neon)", "JWT", "Zod", "Cloudinary", "Vercel", "Render"],
     live: "https://asma-kitchens.vercel.app/",
     src: "/assets/asma-kitchens.jpg",
     links: [
       { label: "Website", href: "https://asma-kitchens.vercel.app/" },
-      { label: "Dashboard", href: "https://asma-kitchens-dashboard.vercel.app/login" },
     ],
   },
   {
     name: "Tabibak - Doctors & Home Nursing Platform (Backend + Dashboard)",
-    description: "Healthcare booking platform for patients, doctors and nurses. Backend API (Express 5, MongoDB): JWT auth with refresh tokens and OTP password reset, doctor and nurse search with geospatial queries (2dsphere), specialty matching and an AI symptom assistant (OpenAI), doctor and home-nursing bookings, reviews with reminder cron jobs, push notifications through a BullMQ and Redis queue with Firebase Cloud Messaging, support chat, audit logs, role checks, AJV validation, input sanitizing, Helmet, HPP and rate limiting. The API is hosted on Render and the staff dashboard (Next.js, Firebase) on Vercel: bookings, providers, patients with analytics and cancellations, settlements, services, accounts, notifications, support chat and audit logs, plus a separate area where doctors and nurses manage their own bookings, settlements and off-days.",
+    description: "Healthcare booking platform for patients, doctors and nurses. Express and MongoDB API with JWT auth, geospatial doctor search, an AI symptom assistant and push notifications, plus a Next.js staff dashboard.",
     tech: ["Node.js", "Express 5", "MongoDB", "Mongoose", "Redis", "BullMQ", "Firebase (FCM, chat)", "OpenAI API", "JWT", "AJV", "Next.js", "React 19", "TypeScript", "Render", "Vercel"],
-    live: "https://staff-dashboard-woad.vercel.app",
     src: "/assets/tabibak-dashboard.jpg",
+  },
+  {
+    name: "Clinic Management System",
+    description: "Full-featured Back-End Management System for a psychological clinic. Features include client booking without registration, secure doctor dashboard, automatic appointment scheduling (online/offline), and complete CRUD operations for managing branches, client files, and session status.",
+    tech: ["Node.js", "Express.js", "Layered Architecture", "PostgreSQL", "JWT", "Helmet", "Multer", "AJV"],
+    live: "https://clinic-system-demo.onrender.com",
+    src: "/assets/Clinic-System-API.png",
     links: [
-      { label: "Dashboard", href: "https://staff-dashboard-woad.vercel.app" },
+      { label: "Demo API (تجريبي)", href: "https://clinic-system-demo.onrender.com" },
     ],
   },
   {
