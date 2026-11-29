@@ -55,6 +55,17 @@ const Projects = memo(() => {
             </div>
 
             <div className="flex gap-4 flex-wrap">
+              {"links" in project && project.links?.map((l: { label: string; href: string }) => (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1 text-sm px-3 py-1 rounded-full border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white transition"
+                >
+                  {l.label} ↗
+                </a>
+              ))}
               {project.github && (
                 <a
                   href={project.github}

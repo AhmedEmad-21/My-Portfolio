@@ -163,11 +163,36 @@ export const projectData = [
     src: "/assets/Clinic-System-API.png",
   },
   {
-    name: "ASMA Kitchens",
-    description: "Modern, performant portfolio website for a kitchen design company. Built from the ground up with a professional stack focusing on clean code, responsiveness, and utilizing the Next.js App Router.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "ESLint", "React Hooks"],
+    name: "Fatafeet - Kids Clothing Store (Full Stack)",
+    description: "Full-stack e-commerce store for a kids' clothing brand, in Arabic RTL. Storefront: age and gender browsing, products with per-variant size/color stock, product comparison, wishlist, cart, cash-on-delivery checkout, order tracking, returns and after-sales requests, bundles, coupons and size guides. Admin dashboard with roles and permissions: orders and shipments, inventory movements, suppliers and purchase orders, carriers and shipping rates, coupons and promos, abandoned carts, stock alerts, reviews and Q&A, content pages, reports and an audit log. Backend: Next.js API routes with Zod validation, idempotency keys and rate limiting, over a 37-model PostgreSQL schema. Includes backup and restore scripts and automated tests (unit, RBAC, order-race and API fuzz).",
+    tech: ["Next.js 15", "React 19", "TypeScript", "Prisma", "PostgreSQL (Neon)", "Zod", "Vitest", "Cloudinary", "Vercel"],
+    live: "https://fatafeet.vercel.app",
+    src: "/assets/fatafeet.jpg",
+    links: [
+      { label: "Store", href: "https://fatafeet.vercel.app" },
+      { label: "Admin Dashboard", href: "https://fatafeet.vercel.app/admin" },
+    ],
+  },
+  {
+    name: "ASMA Kitchens (Full Stack)",
+    description: "Full-stack system for a kitchen showroom, in Arabic RTL, made of three separate apps. Public site: services, projects, materials, offers and FAQ, cost estimate, inspection booking with saved customer details, customer accounts with email password reset, and an interactive 3D kitchen designer (Three.js) with movable appliances, custom room shapes, measurements and PDF export. Management dashboard: jobs and visits, workshop, inventory, materials, finance, staff and accounts, reports and insights, notifications, a map of jobs and full control of the public site content. REST API: Express and Prisma on PostgreSQL with JWT auth, server-enforced roles, Zod validation, Helmet, rate limiting and email via nodemailer, with API, security and test reports.",
+    tech: ["Next.js 15", "React 19", "TypeScript", "Three.js", "Node.js", "Express", "Prisma", "PostgreSQL (Neon)", "JWT", "Zod", "Cloudinary", "Vercel", "Render"],
     live: "https://asma-kitchens.vercel.app/",
-    github: "https://github.com/AhmedEmad-21/ASMA-Project",
+    src: "/assets/asma-kitchens.jpg",
+    links: [
+      { label: "Website", href: "https://asma-kitchens.vercel.app/" },
+      { label: "Dashboard", href: "https://asma-kitchens-dashboard.vercel.app/login" },
+    ],
+  },
+  {
+    name: "Tabibak - Doctors & Home Nursing Platform (Backend + Dashboard)",
+    description: "Healthcare booking platform for patients, doctors and nurses. Backend API (Express 5, MongoDB): JWT auth with refresh tokens and OTP password reset, doctor and nurse search with geospatial queries (2dsphere), specialty matching and an AI symptom assistant (OpenAI), doctor and home-nursing bookings, reviews with reminder cron jobs, push notifications through a BullMQ and Redis queue with Firebase Cloud Messaging, support chat, audit logs, role checks, AJV validation, input sanitizing, Helmet, HPP and rate limiting. Staff dashboard (Next.js, Firebase): bookings, providers, patients with analytics and cancellations, settlements, services, accounts, notifications, support chat and audit logs, plus a separate area where doctors and nurses manage their own bookings, settlements and off-days.",
+    tech: ["Node.js", "Express 5", "MongoDB", "Mongoose", "Redis", "BullMQ", "Firebase (FCM, chat)", "OpenAI API", "JWT", "AJV", "Next.js", "React 19", "TypeScript", "Vercel"],
+    live: "https://staff-dashboard-woad.vercel.app",
+    src: "/assets/tabibak-dashboard.jpg",
+    links: [
+      { label: "Dashboard", href: "https://staff-dashboard-woad.vercel.app" },
+    ],
   },
   {
     name: "My Portfolio",
