@@ -176,9 +176,9 @@ export const projectData = [
     ],
   },
   {
-    name: "Tabibak - Doctors & Home Nursing Platform (Backend + Dashboard)",
-    description: "Healthcare booking platform for patients, doctors and nurses. Express and MongoDB API with JWT auth, geospatial doctor search, an AI symptom assistant and push notifications, plus a Next.js staff dashboard.",
-    tech: ["Node.js", "Express 5", "MongoDB", "Mongoose", "Redis", "BullMQ", "Firebase (FCM, chat)", "OpenAI API", "JWT", "AJV", "Next.js", "React 19", "TypeScript", "Render", "Vercel"],
+    name: "Sanad (سند) - Home Nursing Platform (Backend + Staff Dashboard)",
+    description: "Home-nursing booking platform, pivoted from a doctors app: patients book a nurse for now or a later day, and an automated dispatch engine offers the request to the nearest available nurse, with acceptance windows, cascading reassignment and a staff escalation queue. Express and MongoDB API with JWT auth, governorate-based geospatial matching, push notifications and settlement tracking, plus a Next.js staff dashboard and a Flutter patient/nurse app.",
+    tech: ["Node.js", "Express 5", "MongoDB", "Mongoose", "Redis", "BullMQ", "Firebase (FCM, chat)", "JWT", "AJV", "Next.js", "React 19", "TypeScript", "Flutter", "Render", "Vercel"],
     src: "/assets/tabibak-dashboard.jpg",
   },
   {
